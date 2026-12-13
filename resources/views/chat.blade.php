@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Chat')
+@section('title', 'Herman')
 
 @section('content')
     <div class="page-head">
         <div>
-            <p class="eyebrow">Chat / Live</p>
-            <h1>Chat</h1>
+            <p class="eyebrow">Herman / Live</p>
+            <h1>Herman</h1>
         </div>
         <p class="muted">Talk to the agent. This conversation is private to your browser session.</p>
     </div>

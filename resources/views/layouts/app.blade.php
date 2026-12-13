@@ -19,7 +19,7 @@
         <a class="brand" href="{{ url('/') }}"><span class="brand-mark" aria-hidden="true"></span>Pissbreak</a>
         <nav class="nav" aria-label="Main">
             @auth
-                <a href="{{ route('chat') }}">Chat</a>
+                <a href="{{ route('chat') }}">Herman</a>
                 <a href="{{ route('dashboard') }}">Dashboard</a>
                 @if (auth()->user()->isAdmin())
                     @php
