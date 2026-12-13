@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ChatController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\DownloadController;
 use App\Http\Controllers\HomeController;
@@ -18,6 +19,8 @@ Route::middleware('auth')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+    Route::get('/chat', [ChatController::class, 'index'])->name('chat');
+    Route::post('/api/chat', [ChatController::class, 'send'])->name('api.chat')->middleware('throttle:20,1');
     Route::post('/posts', [DashboardController::class, 'storePost'])->name('posts.store');
     Route::post('/teams/join', [DashboardController::class, 'joinTeam'])->name('teams.join');
 

@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'hermes_a2a' => [
+        'url' => env('HERMES_A2A_URL', 'http://127.0.0.1:9901'),
+        'token' => env('HERMES_A2A_TOKEN'),
+    ],
 ];
